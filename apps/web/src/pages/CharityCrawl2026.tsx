@@ -133,7 +133,7 @@ export function CharityCrawl2026() {
                     ? <span title="Mapped in Crawl" className="flex shrink-0 items-center gap-1 text-[12px] text-dim"><Check className="size-4" /> Mapped</span>
                     : <span className="max-w-24 shrink-0 text-right text-[12px] font-medium text-dim">
                         {canRoute ? 'Needs map pin' : statusMessage[info.operatingStatus] ?? 'Needs review'}
-                      </span>
+                      </span>}
                 </label>
               </li>
             );
