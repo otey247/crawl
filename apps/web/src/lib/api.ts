@@ -92,6 +92,24 @@ export interface SpecialInput {
   crawlId?: string | null;
 }
 
+export interface Charity2026Event {
+  id: string;
+  title: string;
+  date: string;
+  startTime: string;
+  timezone: string;
+  sourceUrl: string;
+  pickup: string;
+  pickupAddress: string;
+  lineupStatus: string;
+  specialsStatus: string;
+  shuttleStatus: string;
+  notes: string;
+  venueNames: string[];
+  sampleVenueNames: string[];
+  candidates: { name: string; venue: VenueDTO | null }[];
+}
+
 export const api = {
   // auth
   devUsers: () => get<UserDTO[]>('/auth/dev-users'),
@@ -196,6 +214,11 @@ export const api = {
   cancelCatchUp: (id: string) => del<{ ok: true }>(`/crawls/${id}/catch-up`),
   recap: (id: string) => get<RecapDTO>(`/crawls/${id}/recap`),
   recapCardUrl: (id: string) => `${BASE}/v1/crawls/${id}/recap/card.png`,
+
+  // charity event: 36 provisional candidate venues, with a selectable personal sample crawl
+  charity2026: () => get<Charity2026Event>('/featured-events/12-bars-of-charity-stl-2026'),
+  createCharity2026Crawl: (b: { venueNames: string[]; visibility: 'public' | 'private'; startTime: string }) =>
+    post<CrawlDetailDTO>('/featured-events/12-bars-of-charity-stl-2026/crawls', b),
 
   // tier 3: templates, events, venue portal, friends
   templates: (neighborhood?: string) => get<TemplateDTO[]>(`/templates${qs({ neighborhood })}`),

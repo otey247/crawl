@@ -11,6 +11,7 @@ import { useNotificationStream } from './lib/socket';
 import { registerServiceWorker } from './lib/sw';
 import { AgeGate } from './pages/AgeGate';
 import { CrawlPage } from './pages/CrawlPage';
+import { CharityCrawl2026 } from './pages/CharityCrawl2026';
 import { CreateCrawl } from './pages/CreateCrawl';
 import { Explore } from './pages/Explore';
 import { InviteLanding } from './pages/InviteLanding';
@@ -103,6 +104,7 @@ export function App() {
         <Route path="/crawls/:id/plan" element={<RequireAuth><PlanCrawl /></RequireAuth>} />
         <Route path="/crawls/:id/recap" element={<RequireAuth><Recap /></RequireAuth>} />
         <Route path="/templates/:id" element={<Template />} />
+        <Route path="/events/12-bars-of-charity-2026" element={<WithNav><CharityCrawl2026 /></WithNav>} />
         <Route path="/u/:id" element={<RequireAuth><UserProfile /></RequireAuth>} />
         <Route path="/venues/manage" element={<RequireAuth><MyVenues /></RequireAuth>} />
         <Route path="/venues/:id/manage" element={<RequireAuth><ManageVenue /></RequireAuth>} />

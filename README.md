@@ -45,6 +45,10 @@ Invite links preview with a generated share card:
 
 ![Share card](docs/screens/share-card.jpg)
 
+## 12 Bars of Charity 2026 (St. Louis)
+
+Explore includes an unofficial sample for the **December 19, 2026** event. See the [36-name provisional venue directory and implementation notes](docs/12-BARS-CHARITY-2026.md). Open `/events/12-bars-of-charity-2026` to review the organizer's **TBD** venue list, choose from verified mapped venues, and make a 2–15 stop personal crawl with route approval. An eight-stop Soulard example is also included in the local development seed. The official specials and shuttle information remain TBD.
+
 ## Quick start (local)
 
 Requirements: Node 22+, Postgres 14+ (PostGIS optional), Redis 6+.
