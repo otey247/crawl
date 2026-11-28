@@ -1,0 +1,330 @@
+{
+  "eventSourceUrl": "https://12barsofcharity.com/st-louis/",
+  "verifiedOn": "2026-11-28",
+  "important": "Addresses establish venue location, not 2026 event participation, hours, specials, shuttles, accessible entrances, or geocoded walking coordinates.",
+  "venues": [
+    {
+      "name": "Atomic by Jamo",
+      "neighborhood": "The Grove",
+      "address": "4140 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://www.jamopresents.com/atomicstl/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "AVA Garden Bar",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, Unit 101, 1st Floor, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlballparkvillage.com/eat-and-drink/ava-garden-bar",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Big Daddy's",
+      "neighborhood": "Soulard",
+      "address": "1000 Sidney St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://bigdaddyssoulardbar.com/job-openings/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Calypso",
+      "neighborhood": "Soulard",
+      "address": "1026 Geyer Ave, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://www.calypsostl.com/contact",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Cardinal Nation",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, Unit 102, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlballparkvillage.com/eat-and-drink/cardinals-nation",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Crown Hall",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, Unit 101, 1st Floor, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://explorestlouis.com/partner/budweiser-brew-house/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active",
+      "note": "Official destination name 'Crown Hall at Budweiser Brew House'. City visitor directory and AVA both list Unit 101 on the first floor; verify distinct entrances before entrance-level navigation.",
+      "additionalSourceUrls": [
+        "https://ballparkvillage.uat.cordish.agencyq.site/eat-and-drink/crown-hall"
+      ]
+    },
+    {
+      "name": "D's Place",
+      "neighborhood": "Soulard",
+      "address": "900 Barton St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://dsplacestl.com/menu",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "DB's",
+      "neighborhood": "Soulard",
+      "address": "1615 S Broadway, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://dbssportsbarstl.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Dukes",
+      "neighborhood": "Soulard",
+      "address": "2001 Menard St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://www.dukesinsoulard.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "FanDuel Sports Network Live!",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, Unit 103, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlballparkvillage.com/Eat-and-Drink/live-arena",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active",
+      "note": "This venue is now advertised as Live! Arena at the same Ballpark Village Unit 103; treat as a renamed venue, not a second bar.",
+      "additionalSourceUrls": [
+        "https://stlballparkvillage.com/private-events/fanduel-sports-network-live"
+      ]
+    },
+    {
+      "name": "Gramophone",
+      "neighborhood": "The Grove",
+      "address": "4243 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://gramophonestl.toast.site/contact-us-2",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Great Grizzly Bear",
+      "neighborhood": "Soulard",
+      "address": "1027 Geyer Ave, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://greatgrizzlystl.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Handle Bar",
+      "neighborhood": "The Grove",
+      "address": "4127 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://www.handlebarstl.com/contact",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "HI-Hat",
+      "neighborhood": "Soulard",
+      "address": "1017 Russell Blvd, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://thehihatstl.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Honky Tonk",
+      "neighborhood": "Downtown",
+      "address": "756 S 4th St, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://www.thehonkytonkstl.com/contact-us",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "ITAP",
+      "neighborhood": "Soulard",
+      "address": "1711 S 9th St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://soulard.org/explore/restaurants/itap/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "La Calle",
+      "neighborhood": "The Grove",
+      "address": "4121 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://www.stlouismexicanrestaurant.com/contact",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active",
+      "note": "The primary lacallestl.com page lists ZIP 63101; another operator website, the Hispanic Chamber, and Explore St. Louis confirm 63110 for 4121 Manchester.",
+      "additionalSourceUrls": [
+        "https://lacallestl.com/",
+        "https://hispanicchamber.hccstl.com/list/member/la-calle-mexican-restaurant-2155"
+      ]
+    },
+    {
+      "name": "McGurk's",
+      "neighborhood": "Soulard",
+      "address": "1200 Russell Blvd, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://mcgurks.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Midwestern",
+      "neighborhood": "Downtown",
+      "address": "900 Spruce St, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://midwesternstl.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Molly's",
+      "neighborhood": "Soulard",
+      "address": "816 Geyer Ave, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://www.mollysinsoulard.com/contact",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Paddy O's",
+      "neighborhood": "Downtown",
+      "address": "618 S 7th St, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlpaddyos.com/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "temporarily_closed",
+      "note": "Official site currently says Temporarily Closed (all days). Verify reopening before adding to a route."
+    },
+    {
+      "name": "PBR",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, Unit 202, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlballparkvillage.com/eat-and-drink/pbr-st-louis",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Platypus",
+      "neighborhood": "The Grove",
+      "address": "4501 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://www.drinkplatypus.com/contact",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Purple Quarters",
+      "neighborhood": "The Grove",
+      "address": "4170 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://community.saucemagazine.com/location/purple-quarters-17356448",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "status_uncertain",
+      "note": "Address is corroborated; current operating status is conflicting and the official domain does not resolve. Verify directly before making selectable.",
+      "additionalSourceUrls": [
+        "https://www.restaurantji.com/mo/st.-louis/parlor-/"
+      ]
+    },
+    {
+      "name": "Ray's SportsHouse",
+      "neighborhood": "Soulard",
+      "address": "1732 S 9th St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://linktr.biz/rayssportshouse",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Rehab",
+      "neighborhood": "The Grove",
+      "address": "4054 Chouteau Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://qcal.app/host/rehab-bar-and-grill",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Shark Bar",
+      "neighborhood": "Ballpark Village",
+      "address": "601 Clark Ave, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://ballparkvillage.uat.cordish.agencyq.site/Eat-and-Drink/Shark-Bar",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active",
+      "note": "Ballpark Village event page explicitly names Shark Bar for Dec 19; official venue detail is currently only reachable through the operator's staging mirror.",
+      "additionalSourceUrls": [
+        "https://stlballparkvillage.com/Events-and-Entertainment/Events/12-Bars-of-Charity"
+      ]
+    },
+    {
+      "name": "Social Bar",
+      "neighborhood": "Soulard",
+      "address": "1551 S 7th St, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://www.socialbarandgrillsoulard.com/contact-us",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Sports & Social",
+      "neighborhood": "Ballpark Village",
+      "address": "651 Clark Ave, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://stlballparkvillage.com/eat-and-drink/sports-and-social",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Tin Roof",
+      "neighborhood": "Downtown",
+      "address": "1000 Clark Ave, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://tinroofstlouis.com/tin-roof/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Tropical Liqueurs STL",
+      "neighborhood": "The Grove",
+      "address": "4104 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://explorestlouis.com/partner/tropical-liqueurs/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active",
+      "note": "The venue's website lists both 63110 and 63116; Explore St. Louis confirms ZIP 63110 for 4104 Manchester.",
+      "additionalSourceUrls": [
+        "https://www.tropsstl.com/"
+      ]
+    },
+    {
+      "name": "Urban Chestnut Brewing Company",
+      "neighborhood": "Multiple locations",
+      "address": null,
+      "sourceUrl": "https://www.urbanchestnut.com/visit",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "location_unspecified",
+      "addressOptions": [
+        "4465 Manchester Ave, St. Louis, MO 63110, USA",
+        "3229 Washington Ave, St. Louis, MO 63103, USA"
+      ],
+      "note": "Two active St. Louis sites: Grove Bierhall and Midtown Biergarten. The 12 Bars organizer does not identify which participates. No map pin may be chosen until confirmed."
+    },
+    {
+      "name": "Wheelhouse",
+      "neighborhood": "Downtown",
+      "address": "1000 Spruce St, St. Louis, MO 63102, USA",
+      "sourceUrl": "https://www.bbb.org/us/mo/saint-louis/profile/restaurants/the-wheelhouse-0734-310619883",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "permanently_closed",
+      "note": "Wheelhouse Downtown closed after New Year's Eve 2025; listing on provisional event page appears stale. Retain former address for historical reconciliation, never route.",
+      "additionalSourceUrls": [
+        "https://www.firstalert4.com/2025/12/20/wheelhouse-downtown-close-after-11-years/"
+      ]
+    },
+    {
+      "name": "Crush Cocktails & Food",
+      "neighborhood": "The Grove",
+      "address": "4130 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://crushcocktailsstl.online/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Chapter 3 Soulard",
+      "neighborhood": "Soulard",
+      "address": "825 Allen Ave, St. Louis, MO 63104, USA",
+      "sourceUrl": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=42395",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    },
+    {
+      "name": "Hot Java Bar",
+      "neighborhood": "The Grove",
+      "address": "4193 Manchester Ave, St. Louis, MO 63110, USA",
+      "sourceUrl": "https://www.hotjava.bar/",
+      "verifiedOn": "2026-11-28",
+      "operatingStatus": "appears_active"
+    }
+  ]
+}

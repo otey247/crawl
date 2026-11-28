@@ -4,7 +4,7 @@ import type { FastifyInstance } from 'fastify';
 import { userId } from '../auth.js';
 import { one, query, tx } from '../db/pool.js';
 import { badRequest, forbidden } from '../lib/errors.js';
-import { charity2026, matchCharityVenue } from '../services/charity2026.js';
+import { charity2026, charityAddressByName, charityVenueRouteEligible, matchCharityVenue } from '../services/charity2026.js';
 import { venueDTO } from '../services/repo.js';
 import { detail } from './crawls.js';
 
@@ -18,8 +18,11 @@ const VENUES = `select v.id, v.osm_id, coalesce(v.name_override, v.name) as name
 async function candidates() {
   const current = await query(VENUES);
   return charity2026.venueNames.map((name) => {
-    const row = matchCharityVenue(name, current);
-    return { name, venue: row ? venueDTO(row, [], charity2026.timezone) : null };
+    const addressInfo = charityAddressByName.get(name);
+    if (!addressInfo) throw new Error(`Address verification missing for ${name}`);
+    // Do not route to closed venues or ambiguous venue locations.
+    const row = charityVenueRouteEligible(addressInfo) ? matchCharityVenue(name, current) : null;
+    return { name, addressInfo, venue: row ? venueDTO(row, [], charity2026.timezone) : null };
   });
 }
 
@@ -43,7 +46,7 @@ export async function charityCrawlRoutes(app: FastifyInstance) {
     const available = await candidates();
     const selected = body.venueNames.map((name) => available.find((x) => x.name === name));
     if (selected.some((x) => !x?.venue)) {
-      throw badRequest('One or more selected venues need a verified location before they can become stops');
+      throw badRequest('Selected venues must have a confirmed operating status and a uniquely mapped location before they can become stops');
     }
     const uid = userId(req);
     const adult = await one('select dob_verified_at from users where id = $1', [uid]);

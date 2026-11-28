@@ -80,7 +80,7 @@ export function CharityCrawl2026() {
           The organizer will review any optimized order before approval.
         </p>
         <div className="mt-4 flex items-center justify-between text-[13px]">
-          <span className="text-dim">{mapped.length} mapped · {candidates.length - mapped.length} require location verification</span>
+          <span className="text-dim">{mapped.length} mapped · {candidates.length - mapped.length} still need map coordinates or operating-status review</span>
           <button onClick={() => setSelected(data.sampleVenueNames.filter((n) => candidates.some((c) => c.name === n && c.venue)))} className="font-semibold text-amber">
             Reset to sample
           </button>
@@ -104,6 +104,14 @@ export function CharityCrawl2026() {
           {filtered.map((entry) => {
             const active = selected.includes(entry.name);
             const resolved = !!entry.venue;
+            const info = entry.addressInfo;
+            const statusMessage: Record<string, string> = {
+              temporarily_closed: 'Temporarily closed',
+              permanently_closed: 'Permanently closed',
+              status_uncertain: 'Status needs review',
+              location_unspecified: 'Branch unspecified',
+            };
+            const canRoute = info.operatingStatus === 'appears_active';
             return (
               <li key={entry.name}>
                 <label className="flex min-h-[64px] items-center gap-3 rounded-2xl border border-line bg-surface p-3">
@@ -112,14 +120,20 @@ export function CharityCrawl2026() {
                   <span className="min-w-0 flex-1">
                     <span className="block text-[15px] font-semibold">{entry.name}</span>
                     <span className="mt-0.5 block text-[12px] text-dim">
-                      {resolved ? (entry.venue?.address || 'Location matched in Crawl') : 'Location not yet verified in Crawl'}
+                      {info.address ?? info.addressOptions?.join(' / ') ?? 'Street address not available'}
                     </span>
+                    {info.note ? <span className="mt-1 block text-[12px] text-dim">{info.note}</span> : null}
+                    <a href={info.sourceUrl} target="_blank" rel="noopener noreferrer"
+                      className="mt-1 inline-flex items-center gap-1 text-[12px] font-medium text-amber"
+                      onClick={(e) => e.stopPropagation()}>
+                      Address source <ExternalLink className="size-3" />
+                    </a>
                   </span>
                   {resolved
                     ? <span title="Mapped in Crawl" className="flex shrink-0 items-center gap-1 text-[12px] text-dim"><Check className="size-4" /> Mapped</span>
-                    : <a href={`https://www.openstreetmap.org/search?query=${encodeURIComponent(entry.name + ' St. Louis Missouri')}`}
-                        target="_blank" rel="noopener noreferrer" className="shrink-0 text-[12px] font-semibold text-amber"
-                        onClick={(e) => e.stopPropagation()}>Find <ExternalLink className="inline size-3" /></a>}
+                    : <span className="max-w-24 shrink-0 text-right text-[12px] font-medium text-dim">
+                        {canRoute ? 'Needs map pin' : statusMessage[info.operatingStatus] ?? 'Needs review'}
+                      </span>}
                 </label>
               </li>
             );
