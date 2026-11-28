@@ -92,6 +92,17 @@ export interface SpecialInput {
   crawlId?: string | null;
 }
 
+export interface CharityVenueAddress {
+  name: string;
+  neighborhood: string;
+  address: string | null;
+  sourceUrl: string;
+  verifiedOn: string;
+  operatingStatus: 'appears_active' | 'temporarily_closed' | 'permanently_closed' | 'status_uncertain' | 'location_unspecified';
+  note?: string;
+  addressOptions?: string[];
+  additionalSourceUrls?: string[];
+}
 export interface Charity2026Event {
   id: string;
   title: string;
@@ -107,7 +118,7 @@ export interface Charity2026Event {
   notes: string;
   venueNames: string[];
   sampleVenueNames: string[];
-  candidates: { name: string; venue: VenueDTO | null }[];
+  candidates: { name: string; venue: VenueDTO | null; addressInfo: CharityVenueAddress }[];
 }
 
 export const api = {
