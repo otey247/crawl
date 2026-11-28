@@ -8,6 +8,7 @@ import { pool } from './db/pool.js';
 import { HttpError } from './lib/errors.js';
 import { authRoutes } from './routes/auth.js';
 import { crawlRoutes } from './routes/crawls.js';
+import { charityCrawlRoutes } from './routes/charityCrawl.js';
 import { liveRoutes } from './routes/live.js';
 import { ogRoutes } from './routes/og.js';
 import { friendRoutes } from './routes/friends.js';
@@ -51,6 +52,7 @@ export async function buildApp(opts: { logger?: boolean } = {}) {
       await v1.register(authRoutes);
       await v1.register(venueRoutes);
       await v1.register(crawlRoutes);
+      await v1.register(charityCrawlRoutes);
       await v1.register(liveRoutes);
       await v1.register(photoRoutes);
       await v1.register(socialRoutes);

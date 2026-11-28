@@ -44,6 +44,23 @@ const local = (iso: string) => DateTime.fromISO(iso, { zone: TZ }).toISO()!;
 export function curatedEvents(): Seed[] {
   const out: Seed[] = [
     {
+      externalId: 'stl-12-bars-of-charity-2026',
+      cityId: 'stl',
+      neighborhoodIds: [], // Event spans Ballpark Village, Soulard, The Grove and other districts.
+      kind: 'festival',
+      title: '12 Bars of Charity · St. Louis 2026',
+      startsAt: local('2026-12-19T14:00'),
+      endsAt: local('2026-12-19T18:00'), // Published 2–6 PM charity window, not a guaranteed end to nightlife.
+      crowdFactor: 1, // No measured crowd factor; leave routing neutral.
+      advice: [
+        'Event date is confirmed for December 19; the listed 2026 venues are still marked TBD.',
+        'The official drink specials and shuttle map have not been posted; do not assume transit or discount eligibility.',
+        'Sweatshirt pickup is at Together Credit Union Plaza, Ballpark Village; pickup hours are TBD.',
+      ],
+      sourceUrl: 'https://12barsofcharity.com/st-louis/',
+      verified: true, // Event date only, not venue participation or specials.
+    },
+    {
       externalId: 'stl-mardi-gras-grand-parade-2027',
       cityId: 'stl',
       neighborhoodIds: ['soulard', 'lafayette-square'],

@@ -134,6 +134,17 @@ export function Explore() {
       {/* Sheet */}
       <div className="relative z-10 -mt-6 rounded-t-[28px] border-t border-line bg-ink px-4 pt-3">
         <div className="mx-auto mb-4 h-1 w-10 rounded-full bg-line-strong" />
+        {Date.now() < Date.parse('2026-12-20T06:00:00Z') ? (
+          <button onClick={() => nav('/events/12-bars-of-charity-2026')}
+            className="mb-4 flex w-full items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4 text-left">
+            <span className="min-w-0">
+              <span className="block text-[12px] font-semibold uppercase tracking-wide text-dim">Dec 19 · St. Louis</span>
+              <span className="mt-1 block font-display text-[19px] font-semibold">12 Bars of Charity 2026</span>
+              <span className="mt-1 block text-[13px] text-dim">Browse 36 listed venues · final lineup TBD</span>
+            </span>
+            <ChevronRight className="size-5 shrink-0 text-amber" />
+          </button>
+        ) : null}
         {events.data?.length ? (
           <div className="mb-4">
             <EventBanner events={events.data} tz={hood?.timezone ?? 'America/Chicago'} />

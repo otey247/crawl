@@ -215,6 +215,28 @@ async function main() {
     status: 'planned',
   });
 
+  // Event sample: an UNOFFICIAL eight-stop walk drawn from the 36-name tentative 2026 list.
+  // The full source list remains in the featured event directory; do not add 36 stops to one walk.
+  await crawl({
+    organizer: alex,
+    title: '12 Bars of Charity 2026 · Soulard Sample',
+    description: 'Unofficial Soulard example for December 19. Event venue list, specials, and shuttle route still TBD. Personal route, not an organizer itinerary.',
+    visibility: 'public',
+    start: DateTime.fromISO('2026-12-19T14:00', { zone: tz }),
+    stops: [
+      ["McGurk's Irish Pub", 30],
+      ["Molly's in Soulard", 30],
+      ['The Hi-Hat', 30],
+      ["Duke's", 30],
+      ["D's Place", 30],
+      ["Big Daddy's", 30],
+      ['Great Grizzly Bear', 30],
+      ['International Tap House', 30],
+    ],
+    members: [],
+    status: 'planned',
+  });
+
   // 4. A finished crawl so Visited History has content.
   const lastWeek = tonight.minus({ days: 7 });
   const past = await crawl({
@@ -248,6 +270,8 @@ async function main() {
     ['live-music-night', 'Live Music Night', 'Bands most nights of the week, ending at the Irish pub.', [['1860 Saloon', 60], ["Hammerstone's", 50], ['Great Grizzly Bear', 50], ["McGurk's Irish Pub", 45]], ['Live music']],
     ['patio-hop', 'Patio Hop', 'For warm evenings: garden, courtyard and sidewalk patios.', [["Molly's in Soulard", 50], ["McGurk's Irish Pub", 50], ['The Hi-Hat', 40], ['Eat Crow', 45]], ['Patio', 'Warm weather']],
     ['biergarten-to-broadway', 'Biergarten to Broadway', 'Start under the oaks at the brewery and work east toward Broadway.', [['The Biergarten', 60], ["Big Daddy's", 45], ['Bastille', 40], ["Duke's", 45]], ['Brewery', 'Game day']],
+    ['12-bars-charity-2026-soulard-sample', '12 Bars of Charity 2026 · Soulard Sample', 'Unofficial eight-stop example drawn from the event\'s provisional venue list. December 19, 2026; specials and shuttles TBD.',
+      [["McGurk's Irish Pub", 30], ["Molly's in Soulard", 30], ['The Hi-Hat', 30], ["Duke's", 30], ["D's Place", 30], ["Big Daddy's", 30], ['Great Grizzly Bear', 30], ['International Tap House', 30]], ['Charity', 'December 19']],
   ];
   for (const [slug, title, description, stops, tags] of T) {
     await query(`insert into templates (slug, title, description, neighborhood_id, curated, stops, tags) values ($1,$2,$3,'soulard',true,$4,$5)`, [
@@ -270,7 +294,7 @@ async function main() {
   await follow(sam, alex);
 
   console.log(`Templates: ${T.length} · events: ${eventCount}`);
-  console.log('Seeded: 4 crawls, %d dev users. Default dev user: Alex Rivera', users.length);
+  console.log('Seeded: 5 crawls, %d dev users. Default dev user: Alex Rivera', users.length);
 }
 
 main()
