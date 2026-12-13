@@ -1,22 +1,21 @@
-# 12 Bars of Charity · St. Louis 2026 sample
+# 12 Bars of Charity 2026 in St. Louis
 
-**Official event:** Saturday, December 19, 2026. Source: https://12barsofcharity.com/st-louis/ (checked November 28, 2026).
+Crawl includes an unofficial sample for the Saturday, December 19, 2026 event. The sample uses eight mapped Soulard venues. The separate directory preserves 36 candidate names from the event research.
 
-The organizer page says **2026 Participating Venues TBD**, **Drink Specials TBD**, **Shuttle Map TBD** and **Sweatshirt Pickup Times TBD**. The list of 36 venue names is reproduced as *provisional candidates*, not a confirmed lineup or route. The pickup site is Together Credit Union Plaza at Ballpark Village. Ballpark Village advertises a 2 PM start: https://stlballparkvillage.com/Events-and-Entertainment/Events/12-Bars-of-Charity.
+In the November 28, 2026 source snapshot, the organizer marked the venue lineup, specials, shuttle map, and sweatshirt pickup times as pending. Ballpark Village listed the pickup site as Together Credit Union Plaza and advertised a 2 p.m. start. Check the organizer before making plans. [12 Bars of Charity](https://12barsofcharity.com/st-louis/) · [Ballpark Village event listing](https://stlballparkvillage.com/Events-and-Entertainment/Events/12-Bars-of-Charity)
 
-## Find it in Crawl
+## Create a personal crawl
 
-- In Explore, open **12 Bars of Charity 2026**. URL: `/events/12-bars-of-charity-2026`.
-- The page shows all **36 names**, their location-match state, and a map with pins for the ones already in Crawl's St. Louis venue database.
-- The preselected **eight-stop sample** uses existing OpenStreetMap-backed Soulard places: McGurk's, Molly's, HI-Hat, Dukes, D's Place, Big Daddy's, Great Grizzly Bear, and ITAP.
-- Change the stops (2–15 mapped locations), starting time, and public/private visibility. **Create draft and review route** creates your personal draft for Dec 19; open the Plan tab to optimize and explicitly approve the walking route.
-- There is no official order and no reason to try to walk all 36 bars. The 15-stop guard remains in effect, and the event includes destinations in different neighborhoods. Do not infer shuttle legs from a walking-route calculation.
+1. From **Explore**, open **12 Bars of Charity 2026**, or open the [local event page](http://localhost:5173/events/12-bars-of-charity-2026).
+2. Review the preselected Soulard sample. It uses McGurk's, Molly's, HI-Hat, Dukes, D's Place, Big Daddy's, Great Grizzly Bear, and ITAP.
+3. Choose 2 to 15 mapped stops, a start time, and public or private visibility. Select **Create draft and review route** to create your own December 19 crawl. Sign in and complete the 21+ confirmation if prompted.
+4. In the plan editor, choose **Optimize route**, review the stop order, and approve it. The route describes a walk between selected stops. Consult the organizer for any shuttle schedule, pickup instructions, or ticket requirements.
 
-## Verified street addresses (research as of November 28, 2026)
+<img src="readme/assets/charity-crawl.webp" alt="12 Bars of Charity planner with eight mapped Soulard stops and source links for candidate venues" width="430">
 
-The [source-linked address fixture](../apps/api/data/events/12-bars-of-charity-stl-2026-addresses.json) records **35 specific street addresses** plus both known Urban Chestnut locations. These are verified physical locations, **not confirmation of participation in the 2026 event**, current business operating hours, approved route stops, or pedestrian coordinates. 12 Bars of Charity still labels its 2026 venue list, specials and shuttle map TBD.
+## Venue address research
 
-All addresses below are in **St. Louis, Missouri, United States**. A street address alone cannot put a safe pin on the walking map; that requires a unique currently operating venue and independently checked coordinates.
+The [source-linked address fixture](../apps/api/data/events/12-bars-of-charity-stl-2026-addresses.json) records 35 single addresses and two Urban Chestnut addresses. All are in St. Louis, Missouri. The table records research as of November 28, 2026. Addresses identify candidate properties. Event participation, operating status, and coordinates for walking directions require separate confirmation.
 
 | Organizer-listed venue | Neighborhood | Verified address | Operational caveat | Source |
 | --- | --- | --- | --- | --- |
@@ -57,34 +56,26 @@ All addresses below are in **St. Louis, Missouri, United States**. A street addr
 | Chapter 3 Soulard | Soulard | 825 Allen Ave, St. Louis, MO 63104, USA | Address confirmed | [Evidence](https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=42395) |
 | Hot Java Bar | The Grove | 4193 Manchester Ave, St. Louis, MO 63110, USA | Address confirmed | [Evidence](https://www.hotjava.bar/) |
 
-### Review before publishing a walking route
+## Location records that need review
 
-- **Wheelhouse Downtown** (1000 Spruce St) **permanently closed after December 31, 2025**, despite the tentative organizer list. Do not make it a route stop. [Closure report](https://www.firstalert4.com/2025/12/20/wheelhouse-downtown-close-after-11-years/).
-- **Paddy O's** is at 618 S 7th St, but [its current official website](https://stlpaddyos.com/) says **temporarily closed**. Require a new opening confirmation.
-- **Purple Quarters** is documented at 4170 Manchester Ave, but recent sources conflict on operating status and its domain does not resolve. Verify with the operator.
-- **Urban Chestnut** operates [The Grove Bierhall](https://www.urbanchestnut.com/visit) at 4465 Manchester and the Midtown Biergarten at 3229 Washington. The organizer has not selected one; do not assume.
-- **FanDuel Sports Network Live!** is currently marketed as [Live! Arena](https://stlballparkvillage.com/Eat-and-Drink/live-arena), 601 Clark Ave Unit 103.
-- **Crown Hall** (the Budweiser Brew House space) and **AVA** both publish Unit 101, first floor, at Ballpark Village. Confirm respective venue entrances before entrance-level pedestrian navigation.
-- **La Calle** and **Tropical Liqueurs** have inconsistent ZIP codes on some website pages. The St. Louis geographic address and local tourism/business listings corroborate **63110** for both.
-- Other Ballpark Village businesses are separate establishments even when they use 601 Clark Ave. Do not merge or duplicate their venue IDs because of that shared building address.
+- **Wheelhouse Downtown** closed permanently after December 31, 2025. Keep it out of walking routes. [Closure report](https://www.firstalert4.com/2025/12/20/wheelhouse-downtown-close-after-11-years/)
+- **Paddy O's** was listed as temporarily closed. Confirm a reopening before mapping it. [Venue website](https://stlpaddyos.com/)
+- **Purple Quarters** has conflicting operating-status records. Verify with the operator before mapping it.
+- **Urban Chestnut** has two candidate locations. Map it after the organizer identifies the participating location. [Venue website](https://www.urbanchestnut.com/visit)
+- **FanDuel Sports Network Live!** appears as Live! Arena at 601 Clark Ave, Unit 103. [Ballpark Village venue listing](https://stlballparkvillage.com/Eat-and-Drink/live-arena)
+- **Crown Hall** and **AVA** both publish 601 Clark Ave, Unit 101. Keep separate venue IDs and check the individual entrances before publishing directions. Other tenants also share the building address.
+- **La Calle** and **Tropical Liqueurs** have inconsistent ZIP codes across sources. The address fixture uses 63110 for both, supported by St. Louis geographic addresses and tourism or business listings.
 
-The event page now renders these address records, source links and operating-status flags. Only locations with an unambiguous existing `venues` record and acceptable status may be added to a personal route. No live database was changed in this research update.
+## Adding venues to the map
 
-## Adding the remaining locations
+The event screen shows the full directory and the address research. Only candidates with exactly one matching open venue in St. Louis can be selected. The [matching service](../apps/api/src/services/charity2026.ts) applies explicit aliases where needed.
 
-The original Soulard OSM fixture only covers a subset of these businesses; the curated addresses above are provided for controlled OSM geocoding and venue reconciliation. **Do not insert invented coordinates, reuse the Ballpark Village address for all stadium bars, or silently alias similarly named businesses.** The page preserves all 36 names and marks venues without a unique current St. Louis match as needing verification.
+1. Verify the exact establishment, current address, operating status, and coordinates. Resolve branches and shared buildings individually.
+2. Add or update its `venues` record through the supported [neighborhood import](data-sources.md#maps-and-venues) or a reviewed database import. Set the neighborhood, coordinates, address, and status.
+3. Reload the event page. Confirm that the candidate matches exactly one open venue and the map pin is in the right place. Review walking directions and opening hours before using the venue in a route.
 
-To turn a candidate into a routed stop:
+## Update the event fixtures
 
-1. Confirm its current street address and location from the venue's official site or reliable map data, and verify it's the same establishment (including location for chains).
-2. Add or update a real `venues` record for St. Louis, preferably through `npm run venues:import -- <neighborhood>` for the supported OSM areas, or a reviewed database import. Set `neighborhood_id`, coordinates, address and `status='open'`. A unique exact name is automatically matched; explicit aliases live in `services/charity2026.ts`.
-3. Reload the event page. A candidate becomes selectable only when matched to **exactly one** open venue in a St. Louis neighborhood.
-4. Test pedestrian routes, sidewalks, distances and operating hours. Repeat as the organizer confirms the final lineup.
+The [directory fixture](../apps/api/data/events/12-bars-of-charity-stl-2026.json) supplies the event information. Keep source links and research dates with updates, and add only confirmed, dated event specials. The development seed contains sample offers that do not reflect event discounts.
 
-The event directory is sourced from `apps/api/data/events/12-bars-of-charity-stl-2026.json`. Update that file as the 2026 list changes; retain a link and the publication date. Event-specific drink specials should be added only from confirmed, dated primary-source announcements or venue-managed data. Existing development specials in the Soulard seed are fictional and **must not** be passed off as charity-event discounts.
-
-## Development and safety
-
-`npm run db:seed` **truncates** development tables. It now includes one public example crawl and the curated sample template; never run it against a live database. The featured event GET endpoint works with any migrated database, and its POST endpoint creates a new crawl transactionally for an authenticated adult without resetting data. For existing deployments, `npm run db:migrate` and application deployment are sufficient to make the directory available; the eight-stop sample depends on having the seeded/curated Soulard venues.
-
-The public event is independent of Crawl; do not present the sample as the official organizer itinerary, or imply that Crawl tickets or invitations provide entry, transportation, or event specials.
+The event read endpoint works against a migrated database. Its draft-creation endpoint writes a personal crawl in one transaction for a signed-in user who has confirmed they are 21 or older. To add the directory to an existing deployment, apply migrations and deploy the app. The eight preselected stops require matching Soulard venue records. The development seed resets the database and is for disposable environments only. See [Deployment](deployment.md).
