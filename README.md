@@ -1,117 +1,101 @@
 # Crawl
 
-Plan a pub crawl on open-source maps, invite your crew, and run it live. It launches in **St. Louis**, with **Soulard** as the default neighborhood.
+Crawl helps groups plan and run walking pub crawls in St. Louis, starting in Soulard. Organizers choose venues, review a proposed stop order, and invite people. During the crawl, members can see where the group is headed, check in, and follow changes to arrival times and specials.
 
-- **Build a crawl.** Pick bars on an OpenStreetMap map, set the date, start time and how long you stay at each stop, and add drink specials.
-- **Optimized walking route.** The app solves the best stop order from walking times, specials' time windows and venue hours. You can ask for *quieter* or *scenic* streets, or set a cap on any single walk. Claude turns free-text wishes into solver weights and explains the result. The organizer reviews the result against their own order and approves it.
-- **Live specials.** During the crawl, the app re-projects arrival times as the group moves. A special that is live at the next stop gets a highlight card. If the group will arrive after a special ends, everyone gets an alert. The organizer also gets one-tap fixes: leave earlier, swap the next stop, or skip a stop.
-- **Invites.** Crawls are public or private. Invite links can carry a use limit and an expiry, and you can also invite people directly. Attendees RSVP as **Going**, **Maybe** or **Can't make it**.
-- **Roles.** The organizer can make members co-hosts and can give out crew badges: **Designated Driver**, **Navigator** and **Photographer**.
-- **Shared photo album per crawl.** Photos upload directly to storage through presigned URLs. The server makes thumbnails and runs a moderation check. The album has a Newest / By bar view, a swipe viewer, reporting and auto-hide, and a .zip download once the crawl ends.
-- **Group chat** for each crawl, in real time.
-- **Visited History.** Check in at each stop during the crawl. Once the crawl ends, those bars show up as a completed list in your profile.
-- **Offline mode.** Opening a live crawl (or one starting within a day) saves the itinerary, specials, chat and the map tiles for that area. Chat messages and check-ins made without signal are queued and sent automatically when the connection returns.
-- **Push notifications** (Web Push): a nudge to people who RSVP'd Maybe the day before, a heads-up an hour before start, "group is heading to X" when the group leaves a stop, live specials alerts, and a home-safe check after the crawl.
-- **Safety card.** Call 911, the 988 Lifeline, the crawl's Designated Driver, Uber or Lyft, and two local cab companies (numbers checked against each company's own site). You can also share your location as a map link. After the crawl, members tap **I'm home**, and the organizer sees who hasn't confirmed yet.
-- **Link previews.** Invite and public crawl links show a title, date, first stop and a generated share image in iMessage, WhatsApp, Slack and similar apps.
-- **Crew roles that do something.**
-  - **Navigator:** leads the group's location and gets walking directions to the next stop.
-  - **Designated Drivers:** run a ride board. They offer seats toward an area, and people ask for a ride home (neighborhood, not an address) and take a seat. Seat counts are enforced, and drivers and riders get push notifications. Only Designated Drivers can offer rides.
-  - **Photographer:** picks the album's best shots. The picks show first in the gallery and feed the recap.
-- **Catch up to the group.** Anyone not with the group sees where it is, how far away it is and walking directions. **On my way** posts to chat and alerts the organizer and co-hosts. If the group moves on, they're redirected to the next stop. Arrival is confirmed in chat when they check in, or when their shared location reaches the bar.
-- **Post-crawl recap.** Shows the route walked, the bars, distance, time out, specials caught, check-ins, the best photos and the crew. A shareable 4:5 card includes the route sketch and the numbers but no one's photos or names.
-- **Ready-made crawls.** Four curated Soulard templates (Classic Soulard, Live Music Night, Patio Hop, Biergarten to Broadway), plus any crawl an organizer saves as a template, public or just for themselves. Using one creates your own draft with the same bars and stay lengths, minus any that have since closed.
-- **St. Louis event modes.** Each event shows a banner on the crawl with what to know, and the optimizer pads walking times for the crowds:
-  - **Soulard Mardi Gras Grand Parade** (Feb 6, 2027, from Mardi Gras Inc.): entry points and rideshare drop-offs; walking times padded 60%.
-  - **St. Patrick's Day.**
-  - **All 81 Cardinals home games for 2027**, from the MLB schedule.
-- **Weather.** An hourly National Weather Service forecast for the crawl window, with patio and beer-garden stops flagged when you'd arrive in a rainy hour. The optimizer schedules those stops in drier hours and says so in its explanation. The one-hour reminder includes rain and cold warnings.
-- **Venue portal.** Bar owners and managers claim their listing. An email on the bar's own website domain verifies instantly with a code; anything else goes to an admin review queue. Verified venues post specials marked "From the venue", replace their listing photo with their own, remove wrong crowd reports, and see how many crawls and people are heading their way (counts and times only, never names).
-- **Friends.** Follow people you've crawled with and see the public crawls they're going to under **Friends are going** on Explore. You can set your activity to No one, and private crawls are never shown.
+[Documentation](#documentation-and-support) · [Report an issue](https://github.com/otey247/crawl/issues)
 
-| Explore | Live crawl | Safety | Offline |
-| --- | --- | --- | --- |
-| ![Explore](docs/screens/explore.png) | ![Live](docs/screens/live.png) | ![Safety](docs/screens/safety.png) | ![Offline](docs/screens/offline.png) |
+## See it in action
 
-| Ride board | Catch up | Photographer's picks | Recap |
-| --- | --- | --- | --- |
-| ![Ride board](docs/screens/ride-board.png) | ![Catch up](docs/screens/catch-up.png) | ![Picks](docs/screens/photographer-picks.png) | ![Recap](docs/screens/recap.png) |
+![Crawl on mobile, with Soulard venues on the Explore map and a proposed walking itinerary for the Soulard Saturday Crawl](docs/readme/assets/hero.webp)
 
-| Template | Mardi Gras mode | Weather | Venue portal |
-| --- | --- | --- | --- |
-| ![Template](docs/screens/template.png) | ![Event](docs/screens/event-mode.png) | ![Weather](docs/screens/weather.png) | ![Venue portal](docs/screens/venue-portal.png) |
+Explore the neighborhood and review a proposed route before approving it. These screens use seeded development data and the estimated walking route. [Map data © OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Tiles by OpenFreeMap](https://openfreemap.org/)
 
-Invite links preview with a generated share card:
+<img src="docs/readme/assets/live-crawl.webp" alt="Live Soulard Saturday Crawl with numbered route stops and an estimated arrival at the next stop" width="430">
 
-![Share card](docs/screens/share-card.jpg)
+The live view shows the next stop and its projected arrival. The screenshot uses the development walk simulator.
 
-## 12 Bars of Charity 2026 (St. Louis)
+## Key capabilities
 
-Explore includes an unofficial sample for the **December 19, 2026** event. See the [36-name provisional venue directory and implementation notes](docs/12-BARS-CHARITY-2026.md). Open `/events/12-bars-of-charity-2026` to review the organizer's **TBD** venue list, choose from verified mapped venues, and make a 2–15 stop personal crawl with route approval. An eight-stop Soulard example is also included in the local development seed. The official specials and shuttle information remain TBD.
+- **Plan a walking route.** Start from a template or pick venues from the map. Set the date, start time, and time at each stop. Compare the proposed route with your order using estimated walking times, venue hours, and special windows, then approve the route.
+- **Invite and coordinate.** Share a public or private crawl, collect RSVPs, and assign a Navigator, Photographer, or Designated Driver. Members can chat, check in, and get directions to catch up with the group.
+- **Adjust during the crawl.** Follow live arrival estimates and see when the group may miss a special. Hosts can leave early, swap the next stop, or skip it. The built web app can cache an upcoming or live crawl and queue chat messages and check-ins while offline.
+- **Wrap up.** Use the ride board and home-safe check-in, view the shared photo album, and open a recap of stops visited, time out, and specials caught.
 
-## Quick start (local)
+## Quick start
 
-Requirements: Node 22+, Postgres 14+ (PostGIS optional), Redis 6+.
+Start local PostgreSQL and Redis with the settings in the [prerequisites](#prerequisites-and-compatibility). If Docker is installed, `docker compose up -d --wait db redis` from the cloned checkout starts both with the expected defaults.
 
 ```bash
-npm install
-cp apps/api/.env.example apps/api/.env      # set DATABASE_URL / REDIS_URL if not default
-npm run db:seed                              # migrate + seed St. Louis / Soulard + dev users
-npm run dev                                  # API :4000, web :5173
+git clone https://github.com/otey247/crawl.git
+cd crawl
+npm ci
+cp apps/api/.env.example apps/api/.env
+npm run build -w @crawl/core
+npm run db:seed
+npm run dev
 ```
 
-Open http://localhost:5173 and use **Development · sign in as → Alex Rivera**. Alex organizes *Soulard Saturday Crawl*: hit **Start crawl**, then **Simulate walk** to watch the live engine move the group, fire highlights and flag misses.
+Run the seed against a disposable development database. It migrates the schema, then replaces existing crawl data. If your PostgreSQL or Redis connection differs from the defaults, edit `apps/api/.env` before seeding.
 
-Or run everything in containers:
+Open the [local sign-in page](http://localhost:5173/signin). Under **Development · sign in as**, select **Alex Rivera**. Open **My Crawls**, choose **Soulard Saturday Crawl**, select **Start crawl**, then **Simulate walk**. The live view shows the current or next stop as the simulated group moves.
 
-```bash
-docker compose up --build        # http://localhost:8080
-docker compose run --rm api node dist/db/seed.js
-```
+## Prerequisites and compatibility
 
-## Workspace
-
-```
-packages/core   Shared TypeScript domain logic (no I/O)
-                  solver.ts   Held–Karp TSP-TW + local search, spec cost function
-                  live.ts     ETA projection, pace learning, special states, one-tap fixes
-                  time.ts     Recurring special windows (cross-midnight, weekdays in crawl TZ, DST)
-                  api.ts      Wire DTOs + Socket.IO event contracts shared by API and clients
-apps/api        Fastify + Socket.IO + Postgres + BullMQ
-                  services/optimizer.ts  matrix → penalties → solve → legs → LLM explanation → approve
-                  services/live.ts       geofence arrival/departure, engine ticks, alerts, walk simulator
-                  services/routing.ts    Valhalla → OSRM foot → estimate, cached in Postgres
-                  services/llm.ts        Claude: preference → weights, route explanation (template fallback)
-                  services/queue.ts      route-optimize + photo-process workers (sharp thumbnails)
-                  scripts/import-osm.ts  Overpass venue + road/green sync per neighborhood
-apps/web        React + Vite + MapLibre GL PWA (mobile-first)
-                  features/LiveCrawlView.tsx, PhotoGallery.tsx, People.tsx, Chat.tsx, RoutePanel.tsx …
-```
-
-## Scripts
-
-| Command | What it does |
+| Requirement | Supported local setup |
 | --- | --- |
-| `npm run dev` | API (tsx watch) + web (Vite) |
-| `npm test` | Core unit tests + API integration tests (needs Postgres `crawl_test` + Redis) |
-| `npm run typecheck` | All packages |
-| `npm run build` | Production builds |
-| `npm run db:seed` | **Resets** dev data |
-| `npm run venues:import -- soulard` | Refresh a neighborhood from OpenStreetMap (set `OVERPASS_URL` to your own instance) |
-| `npx tsx apps/api/src/scripts/import-cardinals.ts 2028` | Pull a season's Cardinals home games from the MLB Stats API into `data/events/` |
+| Node.js and npm | Node.js 22 with npm. CI and the container build use Node 22. |
+| PostgreSQL | PostgreSQL 16 is used by CI and Compose. The default URL expects database `crawl`, user `crawl`, password `crawl`, and port 5432. PostGIS is optional. |
+| Redis | Redis 7 is used by CI and Compose. The default URL is `redis://localhost:6379`. |
+| Browser | Use a browser with WebGL for the map. Offline caching and Web Push use the built web app on HTTPS or localhost. |
 
-## Configuration
+## Architecture
 
-See `apps/api/.env.example`. The most important settings:
+```mermaid
+flowchart TD
+    Web["React + MapLibre PWA"] -->|"HTTP and Socket.IO"| API["Fastify API and live engine"]
+    API --> Database["PostgreSQL"]
+    API --> Redis["Redis and BullMQ"]
+    Redis --> Worker["Route and photo workers"]
+    Worker --> Database
+    API --> Media["Local signed media storage"]
+    Worker --> Media
+    Worker --> Providers["Routing, weather, and optional Claude"]
+    Web --> Tiles["External vector tiles"]
+```
 
-- `ANTHROPIC_API_KEY`: turns on Claude (`claude-opus-5-5` at low effort, with server-side refusal fallback) for preference parsing and route explanations. Without a key, the app uses deterministic template explanations and keyword-based preference parsing.
-- `VALHALLA_URL`: a self-hosted Valhalla instance gives preference-aware pedestrian costing. `docker compose --profile routing up valhalla` builds tiles for Missouri. Without it, the app uses the OSRM foot profile and, offline, a straight-line × street-grid estimate.
-- `VITE_TILES_URL` / `VITE_GLYPHS_URL` (web): an OpenMapTiles-schema vector source. The default is OpenFreeMap; point it at self-hosted tiles for production.
+The API owns crawl state and enforces membership and role permissions. The web client renders updates from Socket.IO. The shared TypeScript package calculates route order and ETA changes. See the [architecture guide](docs/ARCHITECTURE.md) for the runtime boundaries and data flows.
 
-## Data and attribution
+## Development and testing
 
-**Venue photos** (`apps/api/data/venue-images/`): 10 Soulard bars have photos taken from each venue's **own website** and credited in-app ("Photo: McGurk's"). No openly licensed photos of these bars existed on Wikimedia Commons. **Get each venue's permission before launch, or replace the photos** through a venue-claim upload. `research-manifest.json` records the source page for every photo and why the other 11 bars have none. The other bars show illustrated art. Two venues are flagged `reported_closed` and hidden from discovery until someone verifies them: Llywelyn's Soulard and Bar 101. Re-run `npx tsx src/scripts/import-venue-images.ts <manifest> <dir>` to refresh.
+```bash
+npm run typecheck
+npm test
+npm run build
+python3 scripts/validate_readme.py README.md --check-linked-docs
+```
 
-Venue locations, hours, roads and parks come from © OpenStreetMap contributors (ODbL). Display names, tags and price levels in the seed are app-side curation. They are stored as overrides and never written back to OSM. **The seeded drink specials are sample data for development**: they are labeled crowd-reported and are not verified offers from those venues.
+`npm test` runs the core unit tests and API integration tests. Create a separate `crawl_test` PostgreSQL database owned by `crawl` before running it. The API tests use Redis database 1 by default. See [Contributing](CONTRIBUTING.md) for test overrides and screenshot maintenance.
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for design notes and where this build differs from the technical spec.
+## Configuration and security
+
+The API reads `apps/api/.env` during local development. The sample config allows seeded sign-in and uses a development signing secret. For a shared environment, disable development sign-in, set a strong JWT secret, and configure the public origins and Web Push keys.
+
+Email-link sign-in and venue-domain verification have development flows. The production code paths require a transactional email integration before those flows can deliver email. See the [configuration reference](docs/configuration.md) and [security reporting guide](SECURITY.md).
+
+## Documentation and support
+
+- [Architecture and implementation boundaries](docs/ARCHITECTURE.md)
+- [Configuration reference](docs/configuration.md)
+- [Deployment and Docker Compose](docs/deployment.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [12 Bars of Charity 2026 sample and venue directory](docs/12-BARS-CHARITY-2026.md)
+- [Data sources and photo attribution](docs/data-sources.md)
+- [GitHub issues](https://github.com/otey247/crawl/issues)
+
+## Contributing
+
+See [Contributing](CONTRIBUTING.md) for setup, verification, and what to include in a pull request.
+
+## License
+
+This repository does not include a software license. OpenStreetMap data is available under the ODbL. Venue photos have separate usage terms. See [Data sources and attribution](docs/data-sources.md).
